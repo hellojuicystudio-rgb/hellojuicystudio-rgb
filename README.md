@@ -46,6 +46,10 @@ minimalista, limpa e feita à mão.
 
 <img src="https://streak-stats.demolab.com?user=hellojuicystudio-rgb&hide_border=true&background=0B0B0D&ring=BED2C3&fire=BED2C3&currStreakLabel=BED2C3&sideLabels=E6EAE3&currStreakNum=E6EAE3&sideNums=E6EAE3&dates=8F968F" alt="Sequência de contribuições" />
 
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hellojuicystudio-rgb&bg_color=0B0B0D&color=E6EAE3&line=BED2C3&point=BED2C3&area=true&area_color=BED2C3&hide_border=true&radius=12&days=31&custom_title=Atividade%20recente" width="100%" alt="Gráfico de atividade" />
+
 
 </div>
 
