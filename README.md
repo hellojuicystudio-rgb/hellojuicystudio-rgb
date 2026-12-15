@@ -10,6 +10,8 @@
 
 [![Site](https://img.shields.io/badge/juicystudio.pages.dev-0B0B0D?style=for-the-badge&logo=cloudflare&logoColor=BED2C3)](https://juicystudio.pages.dev)
 [![X](https://img.shields.io/badge/@JUICYStudio_Lab-0B0B0D?style=for-the-badge&logo=x&logoColor=E6EAE3)](https://x.com/JUICYStudio_Lab)
+[![Instagram](https://img.shields.io/badge/@jheffy_rocha-0B0B0D?style=for-the-badge&logo=instagram&logoColor=BED2C3)](https://instagram.com/jheffy_rocha)
+[![Threads](https://img.shields.io/badge/@jheffy_rocha-0B0B0D?style=for-the-badge&logo=threads&logoColor=E6EAE3)](https://www.threads.com/@jheffy_rocha)
 ![Profile views](https://komarev.com/ghpvc/?username=hellojuicystudio-rgb&style=for-the-badge&color=BED2C3&label=VISITAS)
 
 </div>
